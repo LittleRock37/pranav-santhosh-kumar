@@ -12,21 +12,22 @@ let seed=7;const rnd=(a=0,b=1)=>{seed=(seed*16807)%2147483647;return a+(b-a)*(se
 const CV=P.map(p=>'img/w-'+p.k+'.jpg');
 
 /* ---------- text that decodes itself behind a moving block ---------- */
-const scramble=(el,txt,ms=600)=>{const t0=performance.now(),id=el._s=(el._s||0)+1;const f=t=>{if(el._s!==id)return;const q=clamp((t-t0)/ms),n=Math.floor(q*(txt.length+5)),a=Math.max(0,n-5);if(q>=1){el.textContent=txt;return}el.replaceChildren(txt.slice(0,a));const m=document.createElement('span');m.className='scm';const i=document.createElement('span');i.textContent=txt.slice(a,n);m.append(i);const r=document.createElement('span');r.style.opacity=0;r.textContent=txt.slice(n);el.append(m,r);requestAnimationFrame(f)};requestAnimationFrame(f)};
+const cut=window.Intl&&Intl.Segmenter?new Intl.Segmenter(TX.lang,{granularity:'grapheme'}):null;
+const scramble=(el,txt,ms=600)=>{const g=cut?[...cut.segment(txt)].map(x=>x.segment):[...txt],t0=performance.now(),id=el._s=(el._s||0)+1;const f=t=>{if(el._s!==id)return;const q=clamp((t-t0)/ms),n=Math.floor(q*(g.length+5)),a=Math.max(0,n-5);if(q>=1){el.textContent=txt;return}el.replaceChildren(g.slice(0,a).join(''));const m=document.createElement('span');m.className='scm';const i=document.createElement('span');i.textContent=g.slice(a,n).join('');m.append(i);const r=document.createElement('span');r.style.opacity=0;r.textContent=g.slice(n).join('');el.append(m,r);requestAnimationFrame(f)};requestAnimationFrame(f)};
 
 /* ---------- page parts built from the project data ---------- */
 let len=null;const go=y=>len?len.scrollTo(y,{duration:1.8}):scrollTo({top:y,behavior:calm?'auto':'smooth'});
 const card=(p,i,src)=>{const b=document.createElement('button');b.type='button';const im=new Image();im.src=src;im.alt='';im.loading='lazy';const t=document.createElement('b');t.textContent=p.t;const s=document.createElement('span');s.textContent=p.s;b.append(im,t,s);b.onclick=()=>openCase(i);return b};
-let at=0,covers=[];const D=$('case'),IX=$('index');
+let at=0,covers=[];const D=$('case'),IX=$('index'),LG=$('lang');
 const el=(q,t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;q.append(e);return e};
 const show=i=>{at=i;const p=P[i],b=$('cb');$('ci').src=covers[i];$('ct').textContent=p.t;$('cs').textContent=p.s;b.replaceChildren();for(const [h,x] of p.d){const s=el(b,'section');el(s,'h3',h);if(Array.isArray(x)){const u=el(s,'ul');x.forEach(l=>el(u,'li',l))}else el(s,'p',x)}
  if(p.img.length){const s=el(b,'section'),g=el(s,'div','','pf');for(const [f,t] of p.img){const u=el(g,'figure'),a=el(u,'img');a.src='img/'+f;a.alt=t;el(u,'figcaption',t)}}
- if(p.k==='sport'){const s=el(b,'section');el(s,'h3','Website');const q=el(s,'p'),a=el(q,'a','Open the Sport Together website');a.href='https://claude.ai/artifact/PuM6EaPPH8ym6MnBgcx7FK'}
- const s=el(b,'section','','sk');el(s,'h3','Skills used');el(s,'p',p.skills);D.scrollTop=0};
+ if(p.k==='sport'){const s=el(b,'section');el(s,'h3',TX.site);const q=el(s,'p'),a=el(q,'a',TX.go);a.href='https://claude.ai/artifact/PuM6EaPPH8ym6MnBgcx7FK'}
+ const s=el(b,'section','','sk');el(s,'h3',TX.skills);el(s,'p',p.skills);D.scrollTop=0};
 const openCase=i=>{show(i);if(!D.open)D.showModal();len?.stop()};
-$('cn').onclick=()=>show((at+1)%N);$('ib').onclick=()=>{IX.showModal();len?.stop()};document.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>b.closest('dialog').close());for(const d of[D,IX]){d.setAttribute('data-lenis-prevent','');d.addEventListener('close',()=>{if(!D.open&&!IX.open)len?.start()})}
+$('cn').onclick=()=>show((at+1)%N);$('ib').onclick=()=>{IX.showModal();len?.stop()};document.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>b.closest('dialog').close());$('lc').onclick=()=>{LG.showModal();len?.stop()};for(const d of[D,IX,LG]){d.setAttribute('data-lenis-prevent','');d.addEventListener('close',()=>{if(!D.open&&!IX.open&&!LG.open)len?.start()})}
 const stage=document.querySelector('.stage'),La=$('la'),Lb=$('lb'),Cv=$('cov');
-const A=P.map((p,i)=>{const l=el(La,'li','0%');l.dataset.t=String(i+1).padStart(2,'0')+' / '+p.y;return l}),B=P.map((p,i)=>{const l=el(Lb,'li'),b=el(l,'button','0%');b.type='button';b.setAttribute('aria-label','Open '+p.t);b.onclick=()=>openCase(i);l.dataset.t=p.t;return l});
+const A=P.map((p,i)=>{const l=el(La,'li','0%');l.dataset.t=String(i+1).padStart(2,'0')+' / '+(TX.year[p.y]||p.y);return l}),B=P.map((p,i)=>{const l=el(Lb,'li'),b=el(l,'button','0%');b.type='button';b.setAttribute('aria-label',TX.open+': '+p.t);b.onclick=()=>openCase(i);l.dataset.t=p.t;return l});
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();const t=$(a.getAttribute('href').slice(1));let y=t.getBoundingClientRect().top+scrollY;if('work' in a.dataset)y=flat?$('grid').offsetTop:innerHeight*1.75;else if(!flat&&t.id==='about')y+=innerHeight*.35;else if(!flat&&t.id==='experience')y+=innerHeight*.2;go(y)});
 /* headings decode when they arrive */
 if(!calm){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);scramble(e.target,e.target._t,700)}}),{threshold:.6});document.querySelectorAll('.scr').forEach(h=>{h._t=h.textContent;io.observe(h)})}
@@ -35,7 +36,7 @@ if(!calm){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecti
 const files=[...CV,...(flat?[]:['img/earth.jpg','img/clouds.jpg','img/pranav.jpg','img/mars.jpg','img/carina.jpg'])];
 const got={};let done=0,shown=0;
 const load=async f=>{try{const r=await fetch(f);if(!r.ok)throw 0;const u=URL.createObjectURL(await r.blob()),i=new Image();i.src=u;await i.decode();got[f]=i}catch{await new Promise(z=>{const i=new Image();i.onload=()=>{got[f]=i;z()};i.onerror=z;i.src=f})}done++};
-const ready=Promise.race([Promise.all(files.map(load)),new Promise(z=>setTimeout(z,20000))]).then(()=>{covers=CV.map(f=>got[f]?got[f].src:f);const cs=CV.map(f=>got[f]);P.forEach((p,i)=>{$('ig').append(card(p,i,covers[i]));if(!flat){const b=el(Cv,'button');b.type='button';b.tabIndex=-1;const im=el(b,'img');im.src=covers[i];im.alt=p.t;el(b,'span','Open');b.onclick=()=>openCase(i)}});return cs});
+const ready=Promise.race([Promise.all(files.map(load)),new Promise(z=>setTimeout(z,20000))]).then(()=>{covers=CV.map(f=>got[f]?got[f].src:f);const cs=CV.map(f=>got[f]);P.forEach((p,i)=>{$('ig').append(card(p,i,covers[i]));if(!flat){const b=el(Cv,'button');b.type='button';b.tabIndex=-1;const im=el(b,'img');im.src=covers[i];im.alt=p.t;el(b,'span',TX.open);b.onclick=()=>openCase(i)}});return cs});
 const fill=()=>{if(!$('grid').firstChild)el($('grid'),'div','','gr');P.forEach((p,i)=>$('grid').firstChild.append(card(p,i,covers[i])))};let dead=false;const giveUp=()=>{if(dead)return;dead=true;root.classList.add('flat');root.style.overflow='';len?.start();fill()};
 addEventListener('error',e=>{if(e.error&&!flat&&!(window.__psk&&window.__psk.open))ready.then(giveUp)});
 if(flat){ready.then(fill)}
@@ -127,7 +128,7 @@ cv.addEventListener('webglcontextlost',giveUp);const frame=now=>{if(dead)return;
  const y=scrollY;vel=vel*.9+(y-lastY)*.1;lastY=y;sx+=(mx-sx)*.05;sy+=(my-sy)*.05;
  /* loading */
  if(!t0)t0=now;const age=now-t0,real=warm?1:done/files.length*.9;shown+=(Math.min(real,clamp((age-500)/3600))-shown)*.09;const pc=Math.min(100,Math.round(shown*101));
- if(!open){born=Math.max(0,Math.floor((age-450)/60));U.uDraw.value=ease(clamp((age-350)/2600));orb=mix(Math.PI*2,1.1,ease(clamp(shown)));if(pc!==pct){pct=pc;for(let i=0;i<N;i++){const v=i?clamp(pc-i+1,0,100)+'%':'Loading';A[i].textContent=v;B[N-1-i].firstChild.textContent=v}}if(warm&&pc>=100){open=now;root.classList.add('go');root.style.overflow='';len?.start();for(let i=0;i<N;i++)setTimeout(()=>{scramble(A[i],A[i].dataset.t,560);scramble(B[i].firstChild,B[i].dataset.t,680)},520+i*50)}}
+ if(!open){born=Math.max(0,Math.floor((age-450)/60));U.uDraw.value=ease(clamp((age-350)/2600));orb=mix(Math.PI*2,1.1,ease(clamp(shown)));if(pc!==pct){pct=pc;for(let i=0;i<N;i++){const v=i?clamp(pc-i+1,0,100)+'%':TX.load;A[i].textContent=v;B[N-1-i].firstChild.textContent=v}}if(warm&&pc>=100){open=now;root.classList.add('go');root.style.overflow='';len?.start();for(let i=0;i<N;i++)setTimeout(()=>{scramble(A[i],A[i].dataset.t,560);scramble(B[i].firstChild,B[i].dataset.t,680)},520+i*50)}}
  else if(orb>0){orb=1.1*(1-ease(clamp((now-open)/1500)));if(orb<.0015)orb=0}
  const oq=open?ease(clamp((now-open)/1500)):0;
  const [tp,,tb]=pr(X.top),total=X.top.offsetHeight-H,px=Math.max(0,tp)*total/H; /* screens scrolled inside the stage */

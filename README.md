@@ -11,6 +11,7 @@ My portfolio website: https://littlerock37.github.io/pranav-santhosh-kumar/
 | Project photos | `img/w-….jpg` |
 | Colours and text sizes | `style.css` |
 | 3D scenes and movement | `app.js` |
+| Translations | `i18n/`, one file for each language. After a change in the English text, change the same text there too |
 | CV | `Pranav_Santhosh_Kumar_CV.pdf` (keep the same file name) |
 
 Save the change to the `main` branch. GitHub Pages then updates the website in a few minutes.
