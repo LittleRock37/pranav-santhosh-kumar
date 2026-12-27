@@ -689,7 +689,7 @@ window.PROJECTS=[
  {
   "k": "nutri",
   "t": "Same brand, different recipe?",
-  "s": "Nutri-Score and recipe adaptation. Individual research proposal, 2026",
+  "s": "Nutri-Score and recipe adaptation. Ongoing individual research project, since 2026",
   "y": "2026",
   "d": [
    [
@@ -732,7 +732,7 @@ window.PROJECTS=[
    ],
    [
     "Where it stands",
-    "A research proposal. The data is planned for collection in 2027."
+    "This research project is ongoing. The data is planned for collection in 2027."
    ]
   ],
   "skills": "Literature review, research design, hypotheses, quantitative methods",
