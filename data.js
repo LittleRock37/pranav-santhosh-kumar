@@ -31,7 +31,12 @@ window.PROJECTS=[
    ]
   ],
   "skills": "Excel modelling, make-or-buy, Kraljic matrix, supplier strategy, teamwork",
-  "img": []
+  "img": [
+   [
+    "e-aurora-matrix.jpg",
+    "The Kraljic matrix sorts each purchase by two things: its value and its supply risk."
+   ]
+  ]
  },
  {
   "k": "times",
@@ -94,15 +99,15 @@ window.PROJECTS=[
   "skills": "SAP S/4HANA (academic), process mapping, supply chain, problem analysis, report writing",
   "img": [
    [
-    "toi-systems.jpg",
+    "e-toi-systems.jpg",
     "Separate systems compared with one shared system"
    ],
    [
-    "toi-order.jpg",
+    "e-toi-order.jpg",
     "From customer request to payment"
    ],
    [
-    "toi-purchase.jpg",
+    "e-toi-purchase.jpg",
     "From material need to supplier payment"
    ]
   ]
@@ -145,8 +150,12 @@ window.PROJECTS=[
   "skills": "Performance analysis, dashboards, decision-making, financial statements, teamwork",
   "img": [
    [
-    "cesim-dashboard.jpg",
+    "e-cesim-share.jpg",
     "Performance over eight rounds"
+   ],
+   [
+    "e-cesim-esg.jpg",
+    "Our sustainability (ESG) score rose in every round, from 2.78 to 3.96."
    ]
   ]
  },
@@ -199,8 +208,12 @@ window.PROJECTS=[
   "skills": "Questionnaire design, primary research, data analysis, recommendations",
   "img": [
    [
-    "pds-pages.jpg",
-    "Opinions on food quality, and part of the questionnaire"
+    "e-pds-quality.jpg",
+    "80% said that the quality of the food grains was low."
+   ],
+   [
+    "e-pds-form.jpg",
+    "A questionnaire about the service, the food, the price and the location."
    ]
   ]
  },
@@ -256,11 +269,11 @@ window.PROJECTS=[
   "skills": "Business Model Canvas, value proposition, pricing, prototype testing, pitching",
   "img": [
    [
-    "st-home.jpg",
+    "e-sport-home.jpg",
     "Home page"
    ],
    [
-    "st-games.jpg",
+    "e-sport-games.jpg",
     "Game finder with sample games"
    ]
   ]
@@ -319,7 +332,7 @@ window.PROJECTS=[
   "skills": "Observation, field research, teamwork, turning research into management ideas, visual presentation",
   "img": [
    [
-    "lost-in-sign.jpg",
+    "e-sign-poster.jpg",
     "The poster, made by hand"
    ]
   ]
@@ -371,11 +384,11 @@ window.PROJECTS=[
   "skills": "Market selection, competitor analysis, pricing, entry strategy, risk planning",
   "img": [
    [
-    "datai-market.jpg",
+    "e-datai-market.jpg",
     "The market in Kenya"
    ],
    [
-    "datai-map.jpg",
+    "e-datai-map.jpg",
     "Comparison with ten competitors"
    ]
   ]
@@ -427,15 +440,15 @@ window.PROJECTS=[
   "skills": "Excel, data analysis, customer segments, pricing, campaign ideas",
   "img": [
    [
-    "spotify-market.jpg",
+    "e-spotify-segments.jpg",
     "Market and customer segments"
    ],
    [
-    "spotify-pricing.jpg",
+    "e-spotify-price.jpg",
     "Prices that match listening time"
    ],
    [
-    "spotify-excel.jpg",
+    "e-spotify-leave.jpg",
     "Why users leave (simulated data)"
    ]
   ]
@@ -480,7 +493,12 @@ window.PROJECTS=[
    ]
   ],
   "skills": "PESTEL analysis, market entry, historical research, short report writing",
-  "img": []
+  "img": [
+   [
+    "e-vw-pestel.jpg",
+    "PESTEL report on the United States market, September 2026"
+   ]
+  ]
  },
  {
   "k": "films",
@@ -512,7 +530,12 @@ window.PROJECTS=[
    ]
   ],
   "skills": "Leadership theory, change management, analysis, group presentation",
-  "img": []
+  "img": [
+   [
+    "e-films-five.jpg",
+    "The five ideas"
+   ]
+  ]
  },
  {
   "k": "shein",
@@ -560,7 +583,7 @@ window.PROJECTS=[
   "skills": "Case study research, Triple Bottom Line, stakeholder analysis, academic writing",
   "img": [
    [
-    "shein-matrix.jpg",
+    "e-shein-value.jpg",
     "Value created and value destroyed"
    ]
   ]
@@ -609,15 +632,15 @@ window.PROJECTS=[
   "skills": "SWOT, marketing mix, personas, launch planning, budgeting",
   "img": [
    [
-    "kin-before-after.jpg",
+    "e-kin-change.jpg",
     "Existing design on the left, our proposal on the right"
    ],
    [
-    "kin-moodboard.jpg",
+    "e-kin-mood.jpg",
     "Moodboard for the launch"
    ],
    [
-    "kin-timeline.jpg",
+    "e-kin-weeks.jpg",
     "Five-week plan"
    ]
   ]
@@ -673,15 +696,15 @@ window.PROJECTS=[
   "skills": "Problem framing, user needs, product design, business model, presentation",
   "img": [
    [
-    "nexel-question.jpg",
+    "e-nexel-ask.jpg",
     "How the question changed"
    ],
    [
-    "nexel-confidence.jpg",
+    "e-nexel-score.jpg",
     "The confidence score"
    ],
    [
-    "nexel-model.jpg",
+    "e-nexel-model.jpg",
     "The proposed business model"
    ]
   ]
@@ -736,7 +759,12 @@ window.PROJECTS=[
    ]
   ],
   "skills": "Literature review, research design, hypotheses, quantitative methods",
-  "img": []
+  "img": [
+   [
+    "e-nutri-plan.jpg",
+    "What I would compare"
+   ]
+  ]
  },
  {
   "k": "nature",
@@ -769,7 +797,12 @@ window.PROJECTS=[
    ]
   ],
   "skills": "Research questions, literature review, group presentation",
-  "img": []
+  "img": [
+   [
+    "e-nature-culture.jpg",
+    "The two explanations"
+   ]
+  ]
  },
  {
   "k": "words",
@@ -800,6 +833,11 @@ window.PROJECTS=[
    ]
   ],
   "skills": "Research methods, critical reading, comparison, clear explanation",
-  "img": []
+  "img": [
+   [
+    "e-words-four.jpg",
+    "The four articles"
+   ]
+  ]
  }
 ];
