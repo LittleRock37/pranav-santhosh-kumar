@@ -1,6 +1,6 @@
 # Pranav Santhosh Kumar
 
-My portfolio website: https://littlerock37.github.io/pranav-santhosh-kumar/
+My portfolio website: https://pranavsanthoshkumar.com/
 
 ## How to change it
 
@@ -15,3 +15,5 @@ My portfolio website: https://littlerock37.github.io/pranav-santhosh-kumar/
 | CV | `Pranav_Santhosh_Kumar_CV.pdf` (keep the same file name) |
 
 Save the change to the `main` branch. GitHub Pages then updates the website in a few minutes.
+
+Do not delete the file `CNAME`: it connects the domain pranavsanthoshkumar.com to this website.
