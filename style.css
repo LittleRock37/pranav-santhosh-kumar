@@ -52,3 +52,5 @@ html:not(.flat) .cue{opacity:0}
 @media(max-width:1080px){.top nav a{padding:0 8px;font-size:15px}}@media(max-width:860px){.links a{overflow:hidden}.links span{display:none}.chip{padding:0 13px;min-width:76px}#lang li button{min-height:44px}}
 @media(max-width:860px){:is(:lang(ta),:lang(ml)) .c4{grid-template-columns:1fr}}
 @media(max-width:860px){:is(:lang(ta),:lang(ml)) dl{grid-template-columns:1fr}}
+
+@media(max-width:375px){dd{hyphens:auto;overflow-wrap:anywhere}}
