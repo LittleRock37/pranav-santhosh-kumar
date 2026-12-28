@@ -101,7 +101,7 @@ const crop=im=>{const c=document.createElement('canvas');c.width=c.height=768;co
 
 /* ---------- layout ---------- */
 const X={top:$('top'),about:$('about'),exp:$('experience'),fl:$('flight'),con:$('contact')};let vh8=1;const bigE=document.querySelector('.big');
-const size=()=>{W=root.clientWidth;H=innerHeight;stage.style.height=H+'px';mob=W<=860;R.setPixelRatio(dpr);R.setSize(W,H,false);for(const c of[cam,ec,fc]){c.aspect=W/H;c.updateProjectionMatrix()}vh8=2*Math.tan(Math.PI/8)*(mob?13:10)};addEventListener('resize',size);size();
+const size=()=>{W=root.clientWidth;H=cv.clientHeight||innerHeight;stage.style.height=H+'px';mob=W<=860;R.setPixelRatio(dpr);R.setSize(W,H,false);for(const c of[cam,ec,fc]){c.aspect=W/H;c.updateProjectionMatrix()}vh8=2*Math.tan(Math.PI/8)*(mob?13:10)};addEventListener('resize',size);size();
 const pinkRows=[...$('pink').children];pinkRows.forEach(b=>b.textContent='PRANAV PRANAV PRANAV');
 const caps=[...document.querySelectorAll('.cap p')],marsI=$('mars').firstElementChild,carI=$('carina').firstElementChild,hello=document.querySelector('.hello'),cue=document.querySelector('.cue');
 let mx=0,my=0,sx=0,sy=0;addEventListener('pointermove',e=>{mx=e.clientX/W*2-1;my=e.clientY/H*2-1},{passive:true});
@@ -125,6 +125,8 @@ const q3=new T.Vector3(),q4=new T.Vector3();
 cv.addEventListener('webglcontextlost',giveUp);const frame=now=>{if(dead)return;requestAnimationFrame(frame);len?.raf(now);const t=now/1000,dt=Math.min(.1,(now-last)/1000||.016);
  /* if a device is slow, lower the sharpness a little instead of the speed */
  if(open&&last){slow=slow*.95+(now-last>26?1:0)*.05;if(slow>.6&&dpr>.8){dpr=Math.max(.8,dpr-.25);slow=0;R.setPixelRatio(dpr);R.setSize(W,H,false)}}last=now;
+ /* phone browsers change the screen height while scrolling, often without telling the page */
+ if(Math.abs(cv.clientHeight-H)>1||root.clientWidth!==W)size();
  const y=scrollY;vel=vel*.9+(y-lastY)*.1;lastY=y;sx+=(mx-sx)*.05;sy+=(my-sy)*.05;
  /* loading */
  if(!t0)t0=now;const age=now-t0,real=warm?1:done/files.length*.9;shown+=(Math.min(real,clamp((age-500)/3600))-shown)*.09;const pc=Math.min(100,Math.round(shown*101));
@@ -133,6 +135,7 @@ cv.addEventListener('webglcontextlost',giveUp);const frame=now=>{if(dead)return;
  const oq=open?ease(clamp((now-open)/1500)):0;
  const [tp,,tb]=pr(X.top),total=X.top.offsetHeight-H,px=Math.max(0,tp)*total/H; /* screens scrolled inside the stage */
  const s0=ease(span(px,.05,1.1)),work=clamp((px-1.55)/((total/H-2.75)/(N-1)),0,N-1),leave=span(px,total/H-1.1,total/H),inWork=px>1.25;
+ {const c=cv.getBoundingClientRect(),g=stage.getBoundingClientRect(),o=tp>=0&&tb>H+1?Math.round(c.top+c.height/2-g.top-g.height/2):0,v=Math.abs(o)<160?o+'px':'0px';for(const e of[La,Lb,Cv]){css(e,'top',v);css(e,'bottom',v==='0px'?'0px':-o+'px')}}
  let clear=true;const wipe=()=>{if(clear){R.clear();clear=false}};
  if(tb>-H*.4&&y<total+H*1.4){
   const dark=span(px,.55,1.05);if(stage._d!==dark>.5){stage._d=dark>.5;stage.classList.toggle('dk',stage._d)}
