@@ -101,7 +101,7 @@ const crop=im=>{const c=document.createElement('canvas');c.width=c.height=768;co
 
 /* ---------- layout ---------- */
 const X={top:$('top'),about:$('about'),exp:$('experience'),fl:$('flight'),con:$('contact')};let vh8=1;const bigE=document.querySelector('.big');
-const size=()=>{W=root.clientWidth;H=innerHeight;mob=W<=860;R.setPixelRatio(dpr);R.setSize(W,H,false);for(const c of[cam,ec,fc]){c.aspect=W/H;c.updateProjectionMatrix()}vh8=2*Math.tan(Math.PI/8)*(mob?13:10)};addEventListener('resize',size);size();
+const size=()=>{W=root.clientWidth;H=innerHeight;stage.style.height=H+'px';mob=W<=860;R.setPixelRatio(dpr);R.setSize(W,H,false);for(const c of[cam,ec,fc]){c.aspect=W/H;c.updateProjectionMatrix()}vh8=2*Math.tan(Math.PI/8)*(mob?13:10)};addEventListener('resize',size);size();
 const pinkRows=[...$('pink').children];pinkRows.forEach(b=>b.textContent='PRANAV PRANAV PRANAV');
 const caps=[...document.querySelectorAll('.cap p')],marsI=$('mars').firstElementChild,carI=$('carina').firstElementChild,hello=document.querySelector('.hello'),cue=document.querySelector('.cue');
 let mx=0,my=0,sx=0,sy=0;addEventListener('pointermove',e=>{mx=e.clientX/W*2-1;my=e.clientY/H*2-1},{passive:true});
