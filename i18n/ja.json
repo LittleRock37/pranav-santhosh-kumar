@@ -5,7 +5,7 @@
 "プロジェクト",
 "連絡先",
 "一覧",
-"国際ビジネス開発を学ぶ大学院生。<br>市場調査、戦略、顧客との関係づくりに取り組んでいます。",
+"ビジネス開発、市場調査、パートナーシップ。<br>パリの修士課程に在籍。顧客対応の実務経験あり。",
 "スクロール",
 "履歴書をダウンロード",
 "市場<i>を調べ、</i>お客様<i>と話し、</i>数字<i>を</i>明確な判断<i>に変えます。</i>",
@@ -62,7 +62,7 @@
 "件のプロジェクトと研究",
 "<i>本当の</i>問い<i>を探します。</i>",
 "人<i>に尋ね、</i>数字<i>を確かめます。</i>",
-"チーム<i>で取り組みます。</i>",
+"<i>一人でも、</i>チームでも<i>しっかり働きます。</i>",
 "<i>そして、</i>わかりやすく<i>伝えます。</i>",
 "お話ししましょう<i>。</i>",
 "お仕事、プロジェクト、アイデアのご相談がありましたら、ぜひご連絡ください。",
@@ -79,7 +79,19 @@
 "ウェブサイト",
 "Sport Togetherのサイトを開く",
 "活用したスキル",
-"メール"
+"メール",
+"<i>私に</i>できること",
+"ビジネス開発・営業",
+"17件の顧客を担当し、それを整理するExcelの管理表を作りました。ビジネスモデルの執筆や、市場参入計画の作成にも携わりました。",
+"市場調査・分析",
+"消費者100人への調査を一人で行い、自分の研究も設計しています。Power BI：上級（Tosaテスト 4/5）。",
+"戦略・購買・業務",
+"新製品の内製・外注分析とクラリッチ分析を担当し、SAPの業務プロセスに関する33ページの報告書を共同で執筆しました。",
+"お話しする理由",
+"顧客、数字、信頼関係というビジネスの三つの面を知っています。",
+"16のプロジェクトすべてで、仕事を証拠とともに示しています。",
+"英語とタミル語は流暢で、母語はマラヤーラム語、フランス語は上達中です。",
+"自分のアイデアを出し、最初の問いから最終報告書まで一人で進められます。このうち二つの研究は、すべて自分で行いました。"
 ],
 "d": {
 "International sourcing strategy. ICN group project, 2026": "国際調達戦略。ICNグループ課題、2026年",
@@ -414,6 +426,12 @@
 "Does the importance of religion change it?": "宗教の重要性は影響するのか。",
 "Which of the two matters more?": "どちらの影響がより大きいのか。",
 "How do people manage jealousy and social judgement?": "人々は嫉妬や社会の目にどう向き合うのか。",
-"I opened the presentation and explained the problem, the gap and the research question.": "発表の冒頭を担当し、問題、研究の空白、研究課題を説明しました。"
+"I opened the presentation and explained the problem, the gap and the research question.": "発表の冒頭を担当し、問題、研究の空白、研究課題を説明しました。",
+"This is my own study. I wrote the questions, asked 100 consumers, analysed the answers and wrote the report.": "自分一人で行った研究です。質問を作り、消費者100人に尋ね、回答を分析し、報告書を書きました。",
+"This is my individual research project. I designed the question, the hypotheses and the method.": "個人の研究プロジェクトです。研究課題、仮説、方法を自分で設計しました。",
+"At 100,000 units a year, buying was cheaper than making for all four parts that we compared.": "年間100,000個の場合、比較した4つの部品すべてで、作るより買うほうが安くなりました。",
+"The battery and the glass screen are strategic: they cost a lot and are difficult to replace.": "バッテリーとガラス画面は戦略的な部品です。費用が高く、代わりを見つけるのが困難です。",
+"Supplier G had the best score, 7.85 out of 10. When cost matters most, supplier E wins.": "最高得点は供給業者Gで、10点中7.85点でした。費用を最も重視する場合は、供給業者Eが勝ります。",
+"If the battery takes 129 days instead of 45, the next order must start when 52,537 units are left.": "バッテリーの納期が45日から129日に延びると、残り52,537個の時点で次の注文が必要です。"
 }
 }

@@ -1,5 +1,292 @@
 window.PROJECTS=[
  {
+  "k": "datai",
+  "t": "Data-i in Kenya",
+  "s": "Export strategy. Team of six, 2026",
+  "y": "2026",
+  "d": [
+   [
+    "The question",
+    "How should Data-i, an AI company that studies customer behaviour, enter the Kenyan market?"
+   ],
+   [
+    "My part",
+    "I compared possible target markets and helped to build the business case and the entry plan for Kenya."
+   ],
+   [
+    "Why Kenya",
+    "Kenya had about 54 million active mobile money subscriptions in June 2026, according to the Communications Authority of Kenya. We found no clear leader in this type of service there."
+   ],
+   [
+    "Where to start",
+    "We studied five sectors: banking, telecoms, retail, health and utilities. We chose banking and fintech, beginning in Nairobi."
+   ],
+   [
+    "The competition",
+    "We compared 22 features with ten competitors, using their public material. Most features were equal. The local advantages were mobile money, Swahili and Sheng, and local data hosting. Conversational AI was not live yet, and fraud detection was weak."
+   ],
+   [
+    "The plan",
+    [
+     "A free check of the client’s data.",
+     "A paid pilot of 90 days, to prove the results.",
+     "A yearly plan, Essential or Premium.",
+     "A promotion budget of USD 20,000 for six months, with workshops, LinkedIn and meetings."
+    ]
+   ],
+   [
+    "The risks",
+    "An unknown brand, banks that build their own tools, data rules, and the general election in August 2027. We proposed a plan for each one."
+   ],
+   [
+    "Where it stands",
+    "It is a course proposal, not a real launch."
+   ]
+  ],
+  "skills": "Market selection, competitor analysis, pricing, entry strategy, risk planning",
+  "img": [
+   [
+    "e-datai-market.jpg",
+    "The market in Kenya"
+   ],
+   [
+    "e-datai-map.jpg",
+    "Comparison with ten competitors"
+   ],
+   [
+    "e-datai-price.jpg",
+    "Our pricing idea"
+   ],
+   [
+    "e-datai-budget.jpg",
+    "A promotion budget of USD 20,000 for six months, with workshops, LinkedIn and meetings."
+   ],
+   [
+    "e-datai-road.jpg",
+    "The plan"
+   ]
+  ]
+ },
+ {
+  "k": "sport",
+  "t": "Sport Together",
+  "s": "Business model and website. Team of three, October 2026",
+  "y": "2026",
+  "d": [
+   [
+    "The problem",
+    "Many people in Paris want to play a sport but cannot find players at the right level and time. Beginners and newcomers can feel uncomfortable joining a group that already exists."
+   ],
+   [
+    "Choosing the idea",
+    "We compared our ideas on six points: market, customer value, competition, feasibility, innovation and sustainability. My own idea, Sports Locker, offered smart lockers for renting sports equipment near parks. It scored 19 out of 30. Sport Together scored 25, so we developed that one."
+   ],
+   [
+    "The website",
+    "We made a prototype in French and English. Visitors can search for games by sport, level and time, join a game, and book a beginner lesson with a coach."
+   ],
+   [
+    "The business model",
+    [
+     "Finding and joining games is free.",
+     "Premium costs €1.99 a month or €20 a year.",
+     "Other income: commission on beginner lessons, and partners such as coaches, clubs and brands.",
+     "A first lesson helps a beginner start. Regular games help that person continue."
+    ]
+   ],
+   [
+    "What we planned to test",
+    "Five assumptions: the need, the willingness to pay, local demand, the supply of coaches, and our advantage over other platforms."
+   ],
+   [
+    "Fair and sustainable",
+    [
+     "Free Premium for students with grants and for job seekers.",
+     "A limit on the commission that coaches pay.",
+     "Games close to home, about 20 minutes away.",
+     "Verified profiles, women-only games and an exchange for used equipment."
+    ]
+   ],
+   [
+    "My part",
+    "I wrote the business model report and presented the final pitch of about ten minutes with my team."
+   ],
+   [
+    "Where it stands",
+    "It is a course prototype. It was not launched, and it has no real customers yet."
+   ]
+  ],
+  "skills": "Business Model Canvas, value proposition, pricing, prototype testing, pitching",
+  "img": [
+   [
+    "e-sport-home.jpg",
+    "Home page"
+   ],
+   [
+    "e-sport-games.jpg",
+    "Game finder with sample games"
+   ],
+   [
+    "e-sport-market.jpg",
+    "The problem"
+   ],
+   [
+    "e-sport-rivals.jpg",
+    "The competition"
+   ],
+   [
+    "e-sport-canvas.jpg",
+    "The business model"
+   ]
+  ]
+ },
+ {
+  "k": "pds",
+  "t": "Public Distribution System",
+  "s": "Consumer satisfaction in India. Degree project report, 2023–24",
+  "y": "2024",
+  "d": [
+   [
+    "The question",
+    "How satisfied are consumers with India’s Public Distribution System, the shops that supply food to households at low prices?"
+   ],
+   [
+    "My part",
+    "This is my own study. I wrote the questions, asked 100 consumers, analysed the answers and wrote the report."
+   ],
+   [
+    "How I did it",
+    [
+     "A questionnaire about the service, the food, the price and the location.",
+     "100 consumers in one ward of Kollengode, chosen by purposive sampling.",
+     "Books, journals and official websites as secondary sources."
+    ]
+   ],
+   [
+    "What people said",
+    [
+     "80% said that the quality of the food grains was low.",
+     "75% were satisfied or highly satisfied with the electronic payment and record system (e-POS).",
+     "60% were satisfied with the price.",
+     "60% were satisfied with the location of the shop.",
+     "40% had made a complaint about the food."
+    ]
+   ],
+   [
+    "What it means",
+    "The new technology worked well, but the product itself did not. A modern system does not repair poor quality."
+   ],
+   [
+    "My recommendations",
+    [
+     "Improve the quality of the food.",
+     "Check regularly that products are available.",
+     "Manage complaints properly and act on them.",
+     "Place the shops in clean and suitable locations."
+    ]
+   ],
+   [
+    "The limits",
+    "The study had 100 people, one area and 21 days. It cannot speak for the whole country."
+   ]
+  ],
+  "skills": "Questionnaire design, primary research, data analysis, recommendations",
+  "img": [
+   [
+    "e-pds-quality.jpg",
+    "80% said that the quality of the food grains was low."
+   ],
+   [
+    "e-pds-form.jpg",
+    "A questionnaire about the service, the food, the price and the location."
+   ],
+   [
+    "e-pds-results.jpg",
+    "What people said"
+   ],
+   [
+    "e-pds-who.jpg",
+    "How I did it"
+   ],
+   [
+    "e-pds-buy.jpg",
+    "What people said"
+   ]
+  ]
+ },
+ {
+  "k": "nutri",
+  "t": "Same brand, different recipe?",
+  "s": "Nutri-Score and recipe adaptation. Ongoing individual research project, since 2026",
+  "y": "2026",
+  "d": [
+   [
+    "The question",
+    "To what extent do food multinationals adapt the recipe of the same branded product between European countries that have officially adopted Nutri-Score and those that have not?"
+   ],
+   [
+    "My part",
+    "This is my individual research project. I designed the question, the hypotheses and the method."
+   ],
+   [
+    "Why it matters",
+    "Nutri-Score is a label from A to E on the front of food packs. A company can change the recipe, accept the score or remove the label. Managers have little evidence about what competitors really do."
+   ],
+   [
+    "The gap",
+    "Some studies compare the same product in different countries. Others study the label. This proposal connects the two."
+   ],
+   [
+    "What I would compare",
+    [
+     "Companies: Nestlé, Danone and PepsiCo.",
+     "Products: breakfast cereals, dairy products and soft drinks.",
+     "Countries with the label: France, Belgium and Germany.",
+     "Countries without it: Italy and Poland.",
+     "About 50 products, with up to 250 observations."
+    ]
+   ],
+   [
+    "The two hypotheses",
+    [
+     "The same product has a better score where the label is adopted.",
+     "Recipe differences are larger when the income gap between two countries is larger."
+    ]
+   ],
+   [
+    "The method",
+    "A quantitative study with public data from Open Food Facts, checked against packs or brand websites. The analysis would use a paired comparison test and regression."
+   ],
+   [
+    "The limits",
+    "It would show a relationship, not prove a cause, and five countries are not enough to speak for all companies."
+   ],
+   [
+    "Where it stands",
+    "This research project is ongoing. The data is planned for collection in 2027."
+   ]
+  ],
+  "skills": "Literature review, research design, hypotheses, quantitative methods",
+  "img": [
+   [
+    "e-nutri-plan.jpg",
+    "What I would compare"
+   ],
+   [
+    "e-nutri-why.jpg",
+    "Why it matters"
+   ],
+   [
+    "e-nutri-hyp.jpg",
+    "The two hypotheses"
+   ],
+   [
+    "e-nutri-test.jpg",
+    "The method"
+   ]
+  ]
+ },
+ {
   "k": "aurora",
   "t": "Aurora Smart Home Hub",
   "s": "International sourcing strategy. ICN group project, 2026",
@@ -26,6 +313,15 @@ window.PROJECTS=[
     "I worked in a formula-driven Excel model, so the analysis was built on calculations and not only on opinion."
    ],
    [
+    "What we found",
+    [
+     "At 100,000 units a year, buying was cheaper than making for all four parts that we compared.",
+     "The battery and the glass screen are strategic: they cost a lot and are difficult to replace.",
+     "Supplier G had the best score, 7.85 out of 10. When cost matters most, supplier E wins.",
+     "If the battery takes 129 days instead of 45, the next order must start when 52,537 units are left."
+    ]
+   ],
+   [
     "The result",
     "The analysis supported the team’s final sourcing recommendation."
    ]
@@ -33,12 +329,24 @@ window.PROJECTS=[
   "skills": "Excel modelling, make-or-buy, Kraljic matrix, supplier strategy, teamwork",
   "img": [
    [
-    "e-aurora-matrix.jpg",
-    "The Kraljic matrix sorts each purchase by two things: its value and its supply risk."
+    "e-aurora-map.jpg",
+    "The result"
    ],
    [
-    "e-aurora-decide.jpg",
-    "How it works"
+    "e-aurora-buy.jpg",
+    "What we compared"
+   ],
+   [
+    "e-aurora-supplier.jpg",
+    "What we found"
+   ],
+   [
+    "e-aurora-machine.jpg",
+    "The model"
+   ],
+   [
+    "e-aurora-battery.jpg",
+    "The risks"
    ]
   ]
  },
@@ -125,343 +433,6 @@ window.PROJECTS=[
   ]
  },
  {
-  "k": "cesim",
-  "t": "Cesim simulation",
-  "s": "Team Orche. ICN business functions course",
-  "y": "Course",
-  "d": [
-   [
-    "The question",
-    "How do decisions about production, people, sustainability and money change the results of a whole company?"
-   ],
-   [
-    "The task",
-    "Our team managed a simulated company through eight rounds, and then explained its performance on one page for management."
-   ],
-   [
-    "What went wrong",
-    "We focused on volume and produced too much. By round 3, our global market share had fallen from 17.94% to 1.22%."
-   ],
-   [
-    "How we recovered",
-    "In round 4 we corrected the plan, and our market share returned to 16.06%. From round 5, production was controlled and stable. We finished at 10.24%."
-   ],
-   [
-    "Other results",
-    [
-     "Our sustainability (ESG) score rose in every round, from 2.78 to 3.96.",
-     "Staff turnover rose to more than 18% in round 3 and was close to zero from round 5.",
-     "The equity ratio stayed stable in the last four rounds."
-    ]
-   ],
-   [
-    "The lesson",
-    "Producing more is not the same as performing better. Production must follow demand."
-   ]
-  ],
-  "skills": "Performance analysis, dashboards, decision-making, financial statements, teamwork",
-  "img": [
-   [
-    "e-cesim-share.jpg",
-    "Performance over eight rounds"
-   ],
-   [
-    "e-cesim-esg.jpg",
-    "Our sustainability (ESG) score rose in every round, from 2.78 to 3.96."
-   ],
-   [
-    "e-cesim-rounds.jpg",
-    "How we recovered"
-   ],
-   [
-    "e-cesim-dash.jpg",
-    "The result"
-   ]
-  ]
- },
- {
-  "k": "pds",
-  "t": "Public Distribution System",
-  "s": "Consumer satisfaction in India. Degree project report, 2023–24",
-  "y": "2024",
-  "d": [
-   [
-    "The question",
-    "How satisfied are consumers with India’s Public Distribution System, the shops that supply food to households at low prices?"
-   ],
-   [
-    "How I did it",
-    [
-     "A questionnaire about the service, the food, the price and the location.",
-     "100 consumers in one ward of Kollengode, chosen by purposive sampling.",
-     "Books, journals and official websites as secondary sources."
-    ]
-   ],
-   [
-    "What people said",
-    [
-     "80% said that the quality of the food grains was low.",
-     "75% were satisfied or highly satisfied with the electronic payment and record system (e-POS).",
-     "60% were satisfied with the price.",
-     "60% were satisfied with the location of the shop.",
-     "40% had made a complaint about the food."
-    ]
-   ],
-   [
-    "What it means",
-    "The new technology worked well, but the product itself did not. A modern system does not repair poor quality."
-   ],
-   [
-    "My recommendations",
-    [
-     "Improve the quality of the food.",
-     "Check regularly that products are available.",
-     "Manage complaints properly and act on them.",
-     "Place the shops in clean and suitable locations."
-    ]
-   ],
-   [
-    "The limits",
-    "The study had 100 people, one area and 21 days. It cannot speak for the whole country."
-   ]
-  ],
-  "skills": "Questionnaire design, primary research, data analysis, recommendations",
-  "img": [
-   [
-    "e-pds-quality.jpg",
-    "80% said that the quality of the food grains was low."
-   ],
-   [
-    "e-pds-form.jpg",
-    "A questionnaire about the service, the food, the price and the location."
-   ],
-   [
-    "e-pds-results.jpg",
-    "What people said"
-   ],
-   [
-    "e-pds-who.jpg",
-    "How I did it"
-   ],
-   [
-    "e-pds-buy.jpg",
-    "What people said"
-   ]
-  ]
- },
- {
-  "k": "sport",
-  "t": "Sport Together",
-  "s": "Business model and website. Team of three, October 2026",
-  "y": "2026",
-  "d": [
-   [
-    "The problem",
-    "Many people in Paris want to play a sport but cannot find players at the right level and time. Beginners and newcomers can feel uncomfortable joining a group that already exists."
-   ],
-   [
-    "Choosing the idea",
-    "We compared our ideas on six points: market, customer value, competition, feasibility, innovation and sustainability. My own idea, Sports Locker, offered smart lockers for renting sports equipment near parks. It scored 19 out of 30. Sport Together scored 25, so we developed that one."
-   ],
-   [
-    "The website",
-    "We made a prototype in French and English. Visitors can search for games by sport, level and time, join a game, and book a beginner lesson with a coach."
-   ],
-   [
-    "The business model",
-    [
-     "Finding and joining games is free.",
-     "Premium costs €1.99 a month or €20 a year.",
-     "Other income: commission on beginner lessons, and partners such as coaches, clubs and brands.",
-     "A first lesson helps a beginner start. Regular games help that person continue."
-    ]
-   ],
-   [
-    "What we planned to test",
-    "Five assumptions: the need, the willingness to pay, local demand, the supply of coaches, and our advantage over other platforms."
-   ],
-   [
-    "Fair and sustainable",
-    [
-     "Free Premium for students with grants and for job seekers.",
-     "A limit on the commission that coaches pay.",
-     "Games close to home, about 20 minutes away.",
-     "Verified profiles, women-only games and an exchange for used equipment."
-    ]
-   ],
-   [
-    "My part",
-    "I wrote the business model report and presented the final pitch of about ten minutes with my team."
-   ],
-   [
-    "Where it stands",
-    "It is a course prototype. It was not launched, and it has no real customers yet."
-   ]
-  ],
-  "skills": "Business Model Canvas, value proposition, pricing, prototype testing, pitching",
-  "img": [
-   [
-    "e-sport-home.jpg",
-    "Home page"
-   ],
-   [
-    "e-sport-games.jpg",
-    "Game finder with sample games"
-   ],
-   [
-    "e-sport-market.jpg",
-    "The problem"
-   ],
-   [
-    "e-sport-rivals.jpg",
-    "The competition"
-   ],
-   [
-    "e-sport-canvas.jpg",
-    "The business model"
-   ]
-  ]
- },
- {
-  "k": "expedition",
-  "t": "Lost in sign",
-  "s": "CreaCtive Learning Expedition. Paris Group 3, team of six, November 2026",
-  "y": "2026",
-  "d": [
-   [
-    "The question",
-    "How do people find their way in the city: with their phone, by following signs, or by asking someone?"
-   ],
-   [
-    "What we did",
-    "In three days, we chose the question, spent a full day watching people in Paris, and turned what we saw into a poster and a written dossier."
-   ],
-   [
-    "Where we went",
-    [
-     "Gare de Lyon: a station full of signs. People still used four different guides: a wall map, a phone, the departures board and a person in uniform.",
-     "Boulevard Diderot and La Bastille: outside, people used their phones and followed each other.",
-     "Châtelet – Les Halles: underground, on several levels, people read the signs carefully."
-    ]
-   ],
-   [
-    "How our thinking changed",
-    "We began with the idea that people stop because something is missing. After comparing the places, we asked a better question: what do people trust?"
-   ],
-   [
-    "The insight",
-    "More signs do not mean less confusion. The place decides which options are available, and the traveller decides which one to trust."
-   ],
-   [
-    "What it means for managers",
-    [
-     "A company also has many signs: emails, rules and intranet pages.",
-     "More information does not always bring more clarity.",
-     "Notice where people stop, ask them who or what they trust, and give fewer, clearer instructions at the right moment."
-    ]
-   ],
-   [
-    "The poster",
-    "We made it by hand on A1 paper, with eighteen photos, a real string and an envelope that visitors had to open. In the gallery, visitors called the envelope very original."
-   ],
-   [
-    "What we learned",
-    "To look before explaining. “He is looking at his phone” is a fact. “He is lost” is only an assumption."
-   ],
-   [
-    "Respect for people",
-    "We asked for consent before using a photo in which someone could be recognised."
-   ]
-  ],
-  "skills": "Observation, field research, teamwork, turning research into management ideas, visual presentation",
-  "img": [
-   [
-    "e-sign-poster.jpg",
-    "The poster, made by hand"
-   ],
-   [
-    "e-sign-route.jpg",
-    "Where we went"
-   ],
-   [
-    "e-sign-shift.jpg",
-    "How our thinking changed"
-   ],
-   [
-    "e-sign-work.jpg",
-    "What it means for managers"
-   ]
-  ]
- },
- {
-  "k": "datai",
-  "t": "Data-i in Kenya",
-  "s": "Export strategy. Team of six, 2026",
-  "y": "2026",
-  "d": [
-   [
-    "The question",
-    "How should Data-i, an AI company that studies customer behaviour, enter the Kenyan market?"
-   ],
-   [
-    "My part",
-    "I compared possible target markets and helped to build the business case and the entry plan for Kenya."
-   ],
-   [
-    "Why Kenya",
-    "Kenya had about 54 million active mobile money subscriptions in June 2026, according to the Communications Authority of Kenya. We found no clear leader in this type of service there."
-   ],
-   [
-    "Where to start",
-    "We studied five sectors: banking, telecoms, retail, health and utilities. We chose banking and fintech, beginning in Nairobi."
-   ],
-   [
-    "The competition",
-    "We compared 22 features with ten competitors, using their public material. Most features were equal. The local advantages were mobile money, Swahili and Sheng, and local data hosting. Conversational AI was not live yet, and fraud detection was weak."
-   ],
-   [
-    "The plan",
-    [
-     "A free check of the client’s data.",
-     "A paid pilot of 90 days, to prove the results.",
-     "A yearly plan, Essential or Premium.",
-     "A promotion budget of USD 20,000 for six months, with workshops, LinkedIn and meetings."
-    ]
-   ],
-   [
-    "The risks",
-    "An unknown brand, banks that build their own tools, data rules, and the general election in August 2027. We proposed a plan for each one."
-   ],
-   [
-    "Where it stands",
-    "It is a course proposal, not a real launch."
-   ]
-  ],
-  "skills": "Market selection, competitor analysis, pricing, entry strategy, risk planning",
-  "img": [
-   [
-    "e-datai-market.jpg",
-    "The market in Kenya"
-   ],
-   [
-    "e-datai-map.jpg",
-    "Comparison with ten competitors"
-   ],
-   [
-    "e-datai-price.jpg",
-    "Our pricing idea"
-   ],
-   [
-    "e-datai-budget.jpg",
-    "A promotion budget of USD 20,000 for six months, with workshops, LinkedIn and meetings."
-   ],
-   [
-    "e-datai-road.jpg",
-    "The plan"
-   ]
-  ]
- },
- {
   "k": "spotify",
   "t": "Spotify",
   "s": "Data-driven growth strategy. Team of five, 2026",
@@ -530,169 +501,57 @@ window.PROJECTS=[
   ]
  },
  {
-  "k": "vw",
-  "t": "Volkswagen, 1946",
-  "s": "PESTEL report on the United States market, September 2026",
-  "y": "2026",
+  "k": "cesim",
+  "t": "Cesim simulation",
+  "s": "Team Orche. ICN business functions course",
+  "y": "Course",
   "d": [
    [
     "The question",
-    "Just after the war, was the United States a good market for Volkswagen, and could the company really enter it?"
+    "How do decisions about production, people, sustainability and money change the results of a whole company?"
    ],
-   [
-    "Political: major threat",
-    "German industry was under Allied control, and Volkswagen was under British administration. The company was not free to act alone."
-   ],
-   [
-    "Economic: strong demand, strong rivals",
-    "American buyers had money and wanted cars. About 11% of spending units planned to buy one in 1946. However, Ford, General Motors and Chrysler led the market."
-   ],
-   [
-    "Social: mixed",
-    "New families created demand, but the small Beetle was very different from the cars Americans usually chose."
-   ],
-   [
-    "Technology: mixed",
-    "The Beetle was simple, compact and cheap to run. The American companies had far greater production and distribution."
-   ],
-   [
-    "Environment: low importance",
-    "Environmental rules were very limited at that time."
-   ],
-   [
-    "Legal: high threat",
-    "German exports were restricted, and passenger cars faced a 10% import tariff."
-   ],
-   [
-    "The conclusion",
-    "The market was attractive, but entry was very difficult at that moment. A good market is not always one that you can enter. The first Beetles were shipped to the United States in 1949."
-   ]
-  ],
-  "skills": "PESTEL analysis, market entry, historical research, short report writing",
-  "img": [
-   [
-    "e-vw-pestel.jpg",
-    "PESTEL report on the United States market, September 2026"
-   ],
-   [
-    "e-vw-demand.jpg",
-    "Economic: strong demand, strong rivals"
-   ],
-   [
-    "e-vw-verdict.jpg",
-    "The conclusion"
-   ]
-  ]
- },
- {
-  "k": "films",
-  "t": "Leadership in five films",
-  "s": "Change management and creative leadership. Team of five, 2026",
-  "y": "2026",
-  "d": [
    [
     "The task",
-    "Explain ideas about leadership and change through scenes from films, instead of only through theory."
+    "Our team managed a simulated company through eight rounds, and then explained its performance on one page for management."
    ],
    [
-    "The five ideas",
+    "What went wrong",
+    "We focused on volume and produced too much. By round 3, our global market share had fallen from 17.94% to 1.22%."
+   ],
+   [
+    "How we recovered",
+    "In round 4 we corrected the plan, and our market share returned to 16.06%. From round 5, production was controlled and stable. We finished at 10.24%."
+   ],
+   [
+    "Other results",
     [
-     "Transformational leadership: Invictus. Mandela asks a sports council to change its vote.",
-     "Lewin’s model of change: Hidden Figures. The scene of the bathroom sign.",
-     "Thinking widely, then choosing: Apollo 13. The team must fit a square filter into a round hole.",
-     "Safety to disagree: 12 Angry Men. The secret vote.",
-     "Making sense of a crisis: Margin Call. The meeting at midnight."
+     "Our sustainability (ESG) score rose in every round, from 2.78 to 3.96.",
+     "Staff turnover rose to more than 18% in round 3 and was close to zero from round 5.",
+     "The equity ratio stayed stable in the last four rounds."
     ]
    ],
    [
-    "How we studied each scene",
-    "We described what we saw, explained why it happened with a theory, and connected it to change in organisations."
-   ],
-   [
-    "The message",
-    "Leadership gives direction. Change management helps people to follow it. Creative leadership tests new possibilities, and complex situations need learning and good judgement."
+    "The lesson",
+    "Producing more is not the same as performing better. Production must follow demand."
    ]
   ],
-  "skills": "Leadership theory, change management, analysis, group presentation",
+  "skills": "Performance analysis, dashboards, decision-making, financial statements, teamwork",
   "img": [
    [
-    "e-films-five.jpg",
-    "The five ideas"
+    "e-cesim-share.jpg",
+    "Performance over eight rounds"
    ],
    [
-    "e-films-scene.jpg",
-    "How we studied each scene"
+    "e-cesim-esg.jpg",
+    "Our sustainability (ESG) score rose in every round, from 2.78 to 3.96."
    ],
    [
-    "e-films-logic.jpg",
-    "The message"
+    "e-cesim-rounds.jpg",
+    "How we recovered"
    ],
    [
-    "e-films-lewin.jpg",
-    "The five ideas"
-   ]
-  ]
- },
- {
-  "k": "shein",
-  "t": "SHEIN",
-  "s": "Sustainability challenges in SHEIN’s business model. Team of five",
-  "y": "Case",
-  "d": [
-   [
-    "The question",
-    "SHEIN grows very fast. What does that growth cost the environment and the people who make the clothes?"
-   ],
-   [
-    "The method",
-    "A qualitative case study. We used SHEIN’s own sustainability reports and checked them against academic journals, industry reports, news and NGO publications."
-   ],
-   [
-    "The theory",
-    "The Triple Bottom Line. It judges a company on profit, people and planet, and not on profit alone."
-   ],
-   [
-    "What we compared",
-    "The value created and the value destroyed for four groups: shareholders, customers, workers, and local communities with the environment."
-   ],
-   [
-    "What we found",
-    [
-     "Profit: strong growth through low prices, speed and global reach.",
-     "Planet: more textile waste, and heavy use of water, chemicals and synthetic fabrics.",
-     "People: risks of long working hours, low pay and weak protection at suppliers."
-    ]
-   ],
-   [
-    "Our recommendations",
-    [
-     "Use recycled materials and make clothes that last longer.",
-     "Report emissions and waste openly.",
-     "Check suppliers properly, with fair pay and safe workplaces."
-    ]
-   ],
-   [
-    "The conclusion",
-    "Lasting success needs a balance between profit, planet and people."
-   ]
-  ],
-  "skills": "Case study research, Triple Bottom Line, stakeholder analysis, academic writing",
-  "img": [
-   [
-    "e-shein-value.jpg",
-    "Value created and value destroyed"
-   ],
-   [
-    "e-shein-method.jpg",
-    "The method"
-   ],
-   [
-    "e-shein-balance.jpg",
-    "Our recommendations"
-   ],
-   [
-    "e-shein-trade.jpg",
-    "What we found"
+    "e-cesim-dash.jpg",
+    "The result"
    ]
   ]
  },
@@ -834,70 +693,240 @@ window.PROJECTS=[
   ]
  },
  {
-  "k": "nutri",
-  "t": "Same brand, different recipe?",
-  "s": "Nutri-Score and recipe adaptation. Ongoing individual research project, since 2026",
+  "k": "shein",
+  "t": "SHEIN",
+  "s": "Sustainability challenges in SHEIN’s business model. Team of five",
+  "y": "Case",
+  "d": [
+   [
+    "The question",
+    "SHEIN grows very fast. What does that growth cost the environment and the people who make the clothes?"
+   ],
+   [
+    "The method",
+    "A qualitative case study. We used SHEIN’s own sustainability reports and checked them against academic journals, industry reports, news and NGO publications."
+   ],
+   [
+    "The theory",
+    "The Triple Bottom Line. It judges a company on profit, people and planet, and not on profit alone."
+   ],
+   [
+    "What we compared",
+    "The value created and the value destroyed for four groups: shareholders, customers, workers, and local communities with the environment."
+   ],
+   [
+    "What we found",
+    [
+     "Profit: strong growth through low prices, speed and global reach.",
+     "Planet: more textile waste, and heavy use of water, chemicals and synthetic fabrics.",
+     "People: risks of long working hours, low pay and weak protection at suppliers."
+    ]
+   ],
+   [
+    "Our recommendations",
+    [
+     "Use recycled materials and make clothes that last longer.",
+     "Report emissions and waste openly.",
+     "Check suppliers properly, with fair pay and safe workplaces."
+    ]
+   ],
+   [
+    "The conclusion",
+    "Lasting success needs a balance between profit, planet and people."
+   ]
+  ],
+  "skills": "Case study research, Triple Bottom Line, stakeholder analysis, academic writing",
+  "img": [
+   [
+    "e-shein-value.jpg",
+    "Value created and value destroyed"
+   ],
+   [
+    "e-shein-method.jpg",
+    "The method"
+   ],
+   [
+    "e-shein-balance.jpg",
+    "Our recommendations"
+   ],
+   [
+    "e-shein-trade.jpg",
+    "What we found"
+   ]
+  ]
+ },
+ {
+  "k": "vw",
+  "t": "Volkswagen, 1946",
+  "s": "PESTEL report on the United States market, September 2026",
   "y": "2026",
   "d": [
    [
     "The question",
-    "To what extent do food multinationals adapt the recipe of the same branded product between European countries that have officially adopted Nutri-Score and those that have not?"
+    "Just after the war, was the United States a good market for Volkswagen, and could the company really enter it?"
    ],
    [
-    "Why it matters",
-    "Nutri-Score is a label from A to E on the front of food packs. A company can change the recipe, accept the score or remove the label. Managers have little evidence about what competitors really do."
+    "Political: major threat",
+    "German industry was under Allied control, and Volkswagen was under British administration. The company was not free to act alone."
    ],
    [
-    "The gap",
-    "Some studies compare the same product in different countries. Others study the label. This proposal connects the two."
+    "Economic: strong demand, strong rivals",
+    "American buyers had money and wanted cars. About 11% of spending units planned to buy one in 1946. However, Ford, General Motors and Chrysler led the market."
    ],
    [
-    "What I would compare",
-    [
-     "Companies: Nestlé, Danone and PepsiCo.",
-     "Products: breakfast cereals, dairy products and soft drinks.",
-     "Countries with the label: France, Belgium and Germany.",
-     "Countries without it: Italy and Poland.",
-     "About 50 products, with up to 250 observations."
-    ]
+    "Social: mixed",
+    "New families created demand, but the small Beetle was very different from the cars Americans usually chose."
    ],
    [
-    "The two hypotheses",
-    [
-     "The same product has a better score where the label is adopted.",
-     "Recipe differences are larger when the income gap between two countries is larger."
-    ]
+    "Technology: mixed",
+    "The Beetle was simple, compact and cheap to run. The American companies had far greater production and distribution."
    ],
    [
-    "The method",
-    "A quantitative study with public data from Open Food Facts, checked against packs or brand websites. The analysis would use a paired comparison test and regression."
+    "Environment: low importance",
+    "Environmental rules were very limited at that time."
    ],
    [
-    "The limits",
-    "It would show a relationship, not prove a cause, and five countries are not enough to speak for all companies."
+    "Legal: high threat",
+    "German exports were restricted, and passenger cars faced a 10% import tariff."
    ],
    [
-    "Where it stands",
-    "This research project is ongoing. The data is planned for collection in 2027."
+    "The conclusion",
+    "The market was attractive, but entry was very difficult at that moment. A good market is not always one that you can enter. The first Beetles were shipped to the United States in 1949."
    ]
   ],
-  "skills": "Literature review, research design, hypotheses, quantitative methods",
+  "skills": "PESTEL analysis, market entry, historical research, short report writing",
   "img": [
    [
-    "e-nutri-plan.jpg",
-    "What I would compare"
+    "e-vw-pestel.jpg",
+    "PESTEL report on the United States market, September 2026"
    ],
    [
-    "e-nutri-why.jpg",
-    "Why it matters"
+    "e-vw-demand.jpg",
+    "Economic: strong demand, strong rivals"
    ],
    [
-    "e-nutri-hyp.jpg",
-    "The two hypotheses"
+    "e-vw-verdict.jpg",
+    "The conclusion"
+   ]
+  ]
+ },
+ {
+  "k": "expedition",
+  "t": "Lost in sign",
+  "s": "CreaCtive Learning Expedition. Paris Group 3, team of six, November 2026",
+  "y": "2026",
+  "d": [
+   [
+    "The question",
+    "How do people find their way in the city: with their phone, by following signs, or by asking someone?"
    ],
    [
-    "e-nutri-test.jpg",
-    "The method"
+    "What we did",
+    "In three days, we chose the question, spent a full day watching people in Paris, and turned what we saw into a poster and a written dossier."
+   ],
+   [
+    "Where we went",
+    [
+     "Gare de Lyon: a station full of signs. People still used four different guides: a wall map, a phone, the departures board and a person in uniform.",
+     "Boulevard Diderot and La Bastille: outside, people used their phones and followed each other.",
+     "Châtelet – Les Halles: underground, on several levels, people read the signs carefully."
+    ]
+   ],
+   [
+    "How our thinking changed",
+    "We began with the idea that people stop because something is missing. After comparing the places, we asked a better question: what do people trust?"
+   ],
+   [
+    "The insight",
+    "More signs do not mean less confusion. The place decides which options are available, and the traveller decides which one to trust."
+   ],
+   [
+    "What it means for managers",
+    [
+     "A company also has many signs: emails, rules and intranet pages.",
+     "More information does not always bring more clarity.",
+     "Notice where people stop, ask them who or what they trust, and give fewer, clearer instructions at the right moment."
+    ]
+   ],
+   [
+    "The poster",
+    "We made it by hand on A1 paper, with eighteen photos, a real string and an envelope that visitors had to open. In the gallery, visitors called the envelope very original."
+   ],
+   [
+    "What we learned",
+    "To look before explaining. “He is looking at his phone” is a fact. “He is lost” is only an assumption."
+   ],
+   [
+    "Respect for people",
+    "We asked for consent before using a photo in which someone could be recognised."
+   ]
+  ],
+  "skills": "Observation, field research, teamwork, turning research into management ideas, visual presentation",
+  "img": [
+   [
+    "e-sign-poster.jpg",
+    "The poster, made by hand"
+   ],
+   [
+    "e-sign-route.jpg",
+    "Where we went"
+   ],
+   [
+    "e-sign-shift.jpg",
+    "How our thinking changed"
+   ],
+   [
+    "e-sign-work.jpg",
+    "What it means for managers"
+   ]
+  ]
+ },
+ {
+  "k": "films",
+  "t": "Leadership in five films",
+  "s": "Change management and creative leadership. Team of five, 2026",
+  "y": "2026",
+  "d": [
+   [
+    "The task",
+    "Explain ideas about leadership and change through scenes from films, instead of only through theory."
+   ],
+   [
+    "The five ideas",
+    [
+     "Transformational leadership: Invictus. Mandela asks a sports council to change its vote.",
+     "Lewin’s model of change: Hidden Figures. The scene of the bathroom sign.",
+     "Thinking widely, then choosing: Apollo 13. The team must fit a square filter into a round hole.",
+     "Safety to disagree: 12 Angry Men. The secret vote.",
+     "Making sense of a crisis: Margin Call. The meeting at midnight."
+    ]
+   ],
+   [
+    "How we studied each scene",
+    "We described what we saw, explained why it happened with a theory, and connected it to change in organisations."
+   ],
+   [
+    "The message",
+    "Leadership gives direction. Change management helps people to follow it. Creative leadership tests new possibilities, and complex situations need learning and good judgement."
+   ]
+  ],
+  "skills": "Leadership theory, change management, analysis, group presentation",
+  "img": [
+   [
+    "e-films-five.jpg",
+    "The five ideas"
+   ],
+   [
+    "e-films-scene.jpg",
+    "How we studied each scene"
+   ],
+   [
+    "e-films-logic.jpg",
+    "The message"
+   ],
+   [
+    "e-films-lewin.jpg",
+    "The five ideas"
    ]
   ]
  },

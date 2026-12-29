@@ -17,6 +17,7 @@ const scramble=(el,txt,ms=600)=>{const g=cut?[...cut.segment(txt)].map(x=>x.segm
 
 /* ---------- page parts built from the project data ---------- */
 let len=null;const go=y=>len?len.scrollTo(y,{duration:1.8}):scrollTo({top:y,behavior:calm?'auto':'smooth'});
+document.querySelectorAll('#fit [data-k]').forEach(b=>{const i=P.findIndex(p=>p.k===b.dataset.k);if(i<0){b.remove();return}b.textContent=P[i].t;b.onclick=()=>openCase(i)});
 const card=(p,i,src)=>{const b=document.createElement('button');b.type='button';const im=new Image();im.src=src;im.alt='';im.loading='lazy';const t=document.createElement('b');t.textContent=p.t;const s=document.createElement('span');s.textContent=p.s;b.append(im,t,s);b.onclick=()=>openCase(i);return b};
 let at=0,covers=[];const D=$('case'),IX=$('index'),LG=$('lang');
 const el=(q,t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;q.append(e);return e};
