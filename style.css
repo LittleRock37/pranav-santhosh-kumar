@@ -80,3 +80,6 @@ html.cur #cov span{display:none}
 .why{margin-top:clamp(30px,6vh,70px);max-width:1100px}.why h3{font-weight:700;font-size:20px;margin-bottom:14px}.why li{font:300 clamp(21px,1.9vw,33px)/1.25 var(--ser);border-top:1px solid #ffffff80;padding:12px 0 14px}
 :is(:lang(hi),:lang(ta),:lang(ml),:lang(ar),:lang(ja),:lang(zh)) #fit h3{letter-spacing:0;line-height:1.25;font-size:clamp(25px,2.7vw,48px)}:is(:lang(hi),:lang(ta),:lang(ml),:lang(ar)) :is(#fit p,.why li){line-height:1.5;font-size:clamp(18px,1.4vw,25px)}
 @media(max-width:860px){#fit li{grid-template-columns:1fr;gap:16px;padding-block:24px 30px}#fit{padding-block:12vh 16vh}#fit div{flex-direction:row;flex-wrap:wrap}}
+
+/* power bi result, beside the skill that it proves */
+#fit .pf4{display:block}.pbi{display:flex;align-items:center;gap:16px;margin-top:22px;padding:14px 0;border-block:2px solid #fff;text-decoration:none;font-size:clamp(20px,1.7vw,29px);letter-spacing:-.03em;max-width:460px}.pbi span{display:flex;gap:7px;flex:1;justify-content:flex-end}.pbi i{width:.8em;height:.8em;border-radius:50%;border:2px solid var(--pink);background:var(--pink)}.pbi i:last-child{background:none}.pbi b{white-space:nowrap}#fit li:hover .pbi i{border-color:#fff;background:#fff}#fit li:hover .pbi i:last-child{background:none}.pbi:hover b{text-decoration:underline;text-underline-offset:5px}
