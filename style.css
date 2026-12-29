@@ -109,3 +109,4 @@ html.cur #cov span{display:none}
 /* the page rests while the camera flies */
 .jon .jr{position:fixed;inset:0;width:100%}html:not(.flat) #experience{transition:opacity .22s}.jon #experience{opacity:0}.jtouch{overflow:hidden;touch-action:none;overscroll-behavior:none}
 @media(max-width:860px){#experience{padding-bottom:12vh}.jr figure,.j2{box-shadow:0 6px 18px #0005}}
+.cv2{margin:18px 0 0}.cv2 a{display:inline-block;padding:12px 0;font-weight:700;text-underline-offset:.25em}

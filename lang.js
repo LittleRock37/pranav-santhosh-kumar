@@ -20,6 +20,8 @@ const start=()=>{root.classList.remove('wait');const s=document.createElement('s
  root.lang=l==='zh'?'zh-Hans':l;if(l==='ar')root.dir='rtl';
  document.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=h[e.dataset.i]);document.querySelectorAll('[data-a]').forEach(e=>e.setAttribute('aria-label',h[e.dataset.a]));
  for(const p of window.PROJECTS){p.t=t(p.t);p.s=t(p.s);p.skills=t(p.skills);p.d=p.d.map(([a,b])=>[t(a),Array.isArray(b)?b.map(t):t(b)]);p.img=p.img.map(([f,c])=>[f,t(c)])}
+ /* French visitors get the French CV; the English one stays one click away */
+ if(l==='fr'){const c=document.querySelectorAll('a[href$="Kumar_CV.pdf"]');c.forEach(e=>e.setAttribute('href','Pranav_Santhosh_Kumar_CV_FR.pdf'));const p=document.createElement('p');p.className='cv2';p.innerHTML='<a href="Pranav_Santhosh_Kumar_CV.pdf" download>Télécharger le CV en anglais</a>';document.querySelector('#contact .links').after(p)}
  window.TX={lang:l,load:h[70],open:h[71],year:{Course:h[72],Concept:h[73],Case:h[74],Research:h[75]},site:h[76],go:h[77],skills:h[78]};
  if(F[l]){const [a,b,x,y]=F[l];await Promise.race([css('https://fonts.googleapis.com/css2?family='+a+(b?'&family='+b:'')+'&display=swap'),new Promise(z=>setTimeout(z,3500))]);root.style.setProperty('--sans','"Inter Tight",'+x+',Arial,sans-serif');root.style.setProperty('--ser',(l==='ar'?'':'Newsreader,')+y+',serif')}
 }catch(e){console.warn('language',e);root.lang='en';root.removeAttribute('dir')}start()})();
