@@ -35,6 +35,10 @@ window.PROJECTS=[
    [
     "e-aurora-matrix.jpg",
     "The Kraljic matrix sorts each purchase by two things: its value and its supply risk."
+   ],
+   [
+    "e-aurora-decide.jpg",
+    "How it works"
    ]
   ]
  },
@@ -109,6 +113,14 @@ window.PROJECTS=[
    [
     "e-toi-purchase.jpg",
     "From material need to supplier payment"
+   ],
+   [
+    "e-toi-fix.jpg",
+    "The main cause"
+   ],
+   [
+    "e-toi-steps.jpg",
+    "Our recommendations"
    ]
   ]
  },
@@ -156,6 +168,14 @@ window.PROJECTS=[
    [
     "e-cesim-esg.jpg",
     "Our sustainability (ESG) score rose in every round, from 2.78 to 3.96."
+   ],
+   [
+    "e-cesim-rounds.jpg",
+    "How we recovered"
+   ],
+   [
+    "e-cesim-dash.jpg",
+    "The result"
    ]
   ]
  },
@@ -214,6 +234,18 @@ window.PROJECTS=[
    [
     "e-pds-form.jpg",
     "A questionnaire about the service, the food, the price and the location."
+   ],
+   [
+    "e-pds-results.jpg",
+    "What people said"
+   ],
+   [
+    "e-pds-who.jpg",
+    "How I did it"
+   ],
+   [
+    "e-pds-buy.jpg",
+    "What people said"
    ]
   ]
  },
@@ -275,6 +307,18 @@ window.PROJECTS=[
    [
     "e-sport-games.jpg",
     "Game finder with sample games"
+   ],
+   [
+    "e-sport-market.jpg",
+    "The problem"
+   ],
+   [
+    "e-sport-rivals.jpg",
+    "The competition"
+   ],
+   [
+    "e-sport-canvas.jpg",
+    "The business model"
    ]
   ]
  },
@@ -334,6 +378,18 @@ window.PROJECTS=[
    [
     "e-sign-poster.jpg",
     "The poster, made by hand"
+   ],
+   [
+    "e-sign-route.jpg",
+    "Where we went"
+   ],
+   [
+    "e-sign-shift.jpg",
+    "How our thinking changed"
+   ],
+   [
+    "e-sign-work.jpg",
+    "What it means for managers"
    ]
   ]
  },
@@ -390,6 +446,18 @@ window.PROJECTS=[
    [
     "e-datai-map.jpg",
     "Comparison with ten competitors"
+   ],
+   [
+    "e-datai-price.jpg",
+    "Our pricing idea"
+   ],
+   [
+    "e-datai-budget.jpg",
+    "A promotion budget of USD 20,000 for six months, with workshops, LinkedIn and meetings."
+   ],
+   [
+    "e-datai-road.jpg",
+    "The plan"
    ]
   ]
  },
@@ -450,6 +518,14 @@ window.PROJECTS=[
    [
     "e-spotify-leave.jpg",
     "Why users leave (simulated data)"
+   ],
+   [
+    "e-spotify-signs.jpg",
+    "What we found"
+   ],
+   [
+    "e-spotify-money.jpg",
+    "The data"
    ]
   ]
  },
@@ -497,6 +573,14 @@ window.PROJECTS=[
    [
     "e-vw-pestel.jpg",
     "PESTEL report on the United States market, September 2026"
+   ],
+   [
+    "e-vw-demand.jpg",
+    "Economic: strong demand, strong rivals"
+   ],
+   [
+    "e-vw-verdict.jpg",
+    "The conclusion"
    ]
   ]
  },
@@ -533,6 +617,18 @@ window.PROJECTS=[
   "img": [
    [
     "e-films-five.jpg",
+    "The five ideas"
+   ],
+   [
+    "e-films-scene.jpg",
+    "How we studied each scene"
+   ],
+   [
+    "e-films-logic.jpg",
+    "The message"
+   ],
+   [
+    "e-films-lewin.jpg",
     "The five ideas"
    ]
   ]
@@ -585,6 +681,18 @@ window.PROJECTS=[
    [
     "e-shein-value.jpg",
     "Value created and value destroyed"
+   ],
+   [
+    "e-shein-method.jpg",
+    "The method"
+   ],
+   [
+    "e-shein-balance.jpg",
+    "Our recommendations"
+   ],
+   [
+    "e-shein-trade.jpg",
+    "What we found"
    ]
   ]
  },
@@ -642,6 +750,14 @@ window.PROJECTS=[
    [
     "e-kin-weeks.jpg",
     "Five-week plan"
+   ],
+   [
+    "e-kin-people.jpg",
+    "Who it is for"
+   ],
+   [
+    "e-kin-rivals.jpg",
+    "The competition"
    ]
   ]
  },
@@ -706,6 +822,14 @@ window.PROJECTS=[
    [
     "e-nexel-model.jpg",
     "The proposed business model"
+   ],
+   [
+    "e-nexel-steps.jpg",
+    "How it works"
+   ],
+   [
+    "e-nexel-versus.jpg",
+    "The idea"
    ]
   ]
  },
@@ -738,10 +862,9 @@ window.PROJECTS=[
     ]
    ],
    [
-    "The three hypotheses",
+    "The two hypotheses",
     [
      "The same product has a better score where the label is adopted.",
-     "Scores are more often just inside the limit of a better letter in those countries.",
      "Recipe differences are larger when the income gap between two countries is larger."
     ]
    ],
@@ -763,33 +886,63 @@ window.PROJECTS=[
    [
     "e-nutri-plan.jpg",
     "What I would compare"
+   ],
+   [
+    "e-nutri-why.jpg",
+    "Why it matters"
+   ],
+   [
+    "e-nutri-hyp.jpg",
+    "The two hypotheses"
+   ],
+   [
+    "e-nutri-test.jpg",
+    "The method"
    ]
   ]
  },
  {
   "k": "nature",
-  "t": "Nature or culture?",
-  "s": "Geography, climate and the colour of regions. Team of five, 2026",
+  "t": "Open or hidden?",
+  "s": "Ethical non-monogamy, religion and development. Team of five, 2026",
   "y": "2026",
   "d": [
    [
     "The question",
-    "To what extent do geography and climate, compared with cultural and social factors, determine the colours of a region?"
+    "In some countries, people in ethical non-monogamous relationships (ENM), where everyone knows and agrees, live openly. In others, they hide it. How do economic development and religion together influence this choice, and how do people manage jealousy and social judgement?"
    ],
    [
-    "The two explanations",
+    "What it means",
+    "More than one partner at the same time, where everyone knows and agrees. It is not cheating, and it is not traditional polygamy, because it is based on choice and equality."
+   ],
+   [
+    "The gap",
+    "Most studies use samples from the USA and Western Europe. Few look at development and religion together."
+   ],
+   [
+    "The four parts",
     [
-     "Nature: light, climate and local materials.",
-     "Culture: religion, trade and globalisation."
+     "Does the economic development of a country change it?",
+     "Does the importance of religion change it?",
+     "Which of the two matters more?",
+     "How do people manage jealousy and social judgement?"
     ]
+   ],
+   [
+    "The theory",
+    [
+     "What it is: relationship psychology.",
+     "Why it is open or hidden: society, religion and development.",
+     "How people cope: stigma and emotion regulation."
+    ]
+   ],
+   [
+    "My part",
+    "I opened the presentation and explained the problem, the gap and the research question."
    ],
    [
     "What we did",
     "We set out the problem, reviewed the main streams of literature, and turned a broad idea into a question that can be measured."
-   ],
-   [
-    "The aim",
-    "To compare how much each explanation can tell us about the colours that people use in a place."
    ],
    [
     "The course",
@@ -799,8 +952,20 @@ window.PROJECTS=[
   "skills": "Research questions, literature review, group presentation",
   "img": [
    [
-    "e-nature-culture.jpg",
-    "The two explanations"
+    "e-enm-gap.jpg",
+    "The question"
+   ],
+   [
+    "e-enm-four.jpg",
+    "The four parts"
+   ],
+   [
+    "e-enm-streams.jpg",
+    "The theory"
+   ],
+   [
+    "e-enm-model.jpg",
+    "How it works"
    ]
   ]
  },
@@ -837,6 +1002,14 @@ window.PROJECTS=[
    [
     "e-words-four.jpg",
     "The four articles"
+   ],
+   [
+    "e-words-compare.jpg",
+    "What we compared"
+   ],
+   [
+    "e-words-lesson.jpg",
+    "The main lesson"
    ]
   ]
  }
