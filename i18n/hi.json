@@ -53,7 +53,7 @@
 "वित्तीय रिपोर्टिंग",
 "विभिन्न संस्कृतियों की टीम में काम",
 "भाषाएँ",
-"अंग्रेज़ी, धाराप्रवाह",
+"अंग्रेज़ी, धाराप्रवाह (IELTS 6.5)",
 "फ़्रेंच, सुधार जारी",
 "तमिल, धाराप्रवाह",
 "मलयालम, मातृभाषा",
@@ -91,7 +91,12 @@
 "मैं व्यवसाय के तीन पहलू जानता हूँ: ग्राहक, आँकड़े और संबंध।",
 "मैं अपना काम प्रमाण के साथ दिखाता हूँ, सभी 16 प्रोजेक्ट में।",
 "मैं अंग्रेज़ी और तमिल धाराप्रवाह बोलता हूँ, मलयालम मेरी मातृभाषा है, और मेरी फ़्रेंच बेहतर हो रही है।",
-"मैं अपने विचार लाता हूँ और पहले प्रश्न से अंतिम रिपोर्ट तक अकेले काम कर सकता हूँ। इनमें से दो अध्ययन पूरी तरह मेरे अपने हैं।"
+"मैं अपने विचार लाता हूँ और पहले प्रश्न से अंतिम रिपोर्ट तक अकेले काम कर सकता हूँ। इनमें से दो अध्ययन पूरी तरह मेरे अपने हैं।",
+"उन्होंने पेशेवर सेवाओं के माहौल में पेशेवर व्यवहार, प्रतिबद्धता और सीखने की इच्छा दिखाई।",
+"Arij &amp; Co., चार्टर्ड अकाउंटेंट्स। इंटर्नशिप प्रमाणपत्र, अक्टूबर 2026",
+"स्वयंसेवा",
+"National Service Scheme (NSS)<br>भारत, 2021 – 2024",
+"तीन साल की सेवा: रक्तदान शिविर, प्रौढ़ शिक्षा, छात्रों को पढ़ाना, सफ़ाई अभियान और नशा जागरूकता कार्यक्रम।"
 ],
 "d": {
 "International sourcing strategy. ICN group project, 2026": "अंतरराष्ट्रीय सोर्सिंग रणनीति। ICN समूह परियोजना, 2026",
@@ -139,7 +144,7 @@
 "Separate systems compared with one shared system": "अलग-अलग सिस्टम की एक साझा सिस्टम से तुलना",
 "From customer request to payment": "ग्राहक के अनुरोध से भुगतान तक",
 "From material need to supplier payment": "सामग्री की ज़रूरत से आपूर्तिकर्ता के भुगतान तक",
-"Team Orche. ICN business functions course": "टीम Orche। ICN बिज़नेस फ़ंक्शन कोर्स",
+"Team Ochre. ICN business functions course": "टीम Ochre। ICN बिज़नेस फ़ंक्शन कोर्स",
 "Cesim simulation": "Cesim सिमुलेशन",
 "How do decisions about production, people, sustainability and money change the results of a whole company?": "उत्पादन, लोगों, टिकाऊपन और धन के निर्णय पूरी कंपनी के परिणाम कैसे बदलते हैं?",
 "The task": "कार्य",
@@ -433,6 +438,15 @@
 "At 100,000 units a year, buying was cheaper than making for all four parts that we compared.": "हर साल 100,000 इकाइयों पर, जिन चार पुर्जों की तुलना की गई, उन सभी में बनाने से खरीदना सस्ता था।",
 "The battery and the glass screen are strategic: they cost a lot and are difficult to replace.": "बैटरी और काँच की स्क्रीन रणनीतिक हैं: इनकी लागत अधिक है और इनका विकल्प मिलना कठिन है।",
 "Supplier G had the best score, 7.85 out of 10. When cost matters most, supplier E wins.": "सप्लायर G को सबसे अच्छा स्कोर मिला, 10 में से 7.85। जब लागत सबसे महत्वपूर्ण हो, तो सप्लायर E जीतता है।",
-"If the battery takes 129 days instead of 45, the next order must start when 52,537 units are left.": "यदि बैटरी 45 के बजाय 129 दिन लेती है, तो 52,537 इकाइयाँ बचने पर अगला ऑर्डर देना होगा।"
+"If the battery takes 129 days instead of 45, the next order must start when 52,537 units are left.": "यदि बैटरी 45 के बजाय 129 दिन लेती है, तो 52,537 इकाइयाँ बचने पर अगला ऑर्डर देना होगा।",
+"I was responsible for production. When we had made more than we sold, we reduced the use of our American factories from 100% to 30%.": "उत्पादन की ज़िम्मेदारी मेरी थी। जब हमने बिक्री से अधिक बना लिया, तो हमने अमेरिकी कारखानों का उपयोग 100% से घटाकर 30% कर दिया।",
+"I chose the company and the idea for this project.": "इस प्रोजेक्ट के लिए कंपनी और विचार मैंने चुना।",
+"I was responsible for the report and the presentation.": "रिपोर्ट और प्रस्तुति की ज़िम्मेदारी मेरी थी।",
+"I designed the MVP, the first simple version of the product concept.": "मैंने MVP तैयार किया, यानी उत्पाद की अवधारणा का पहला सरल रूप।",
+"I suggested the grand challenge that we worked on: People and Technology.": "जिस बड़ी चुनौती पर हमने काम किया, वह मैंने सुझाई: लोग और तकनीक।",
+"I chose a scene from the series Andor. It shows the Beckhard-Harris formula: change happens when dissatisfaction, vision and first steps are stronger than resistance.": "मैंने Andor सीरीज़ का एक दृश्य चुना। यह बेकहार्ड-हैरिस सूत्र दिखाता है: बदलाव तब होता है जब असंतोष, दृष्टि और पहले कदम प्रतिरोध से अधिक मज़बूत हों।",
+"We finished second of eight teams, with total earnings of 97.7 billion dollars in the simulation.": "हम 8 टीमों में दूसरे स्थान पर रहे, सिमुलेशन में कुल 97.7 अरब डॉलर के मुनाफ़े के साथ।",
+"We made a profit in every round, and we were first from round 4 to round 6.": "हमने हर राउंड में मुनाफ़ा कमाया, और राउंड 4 से राउंड 6 तक पहले स्थान पर रहे।",
+"Our sustainability score, 3.96, was the best of all eight teams.": "हमारा सस्टेनेबिलिटी स्कोर, 3.96, सभी 8 टीमों में सबसे अच्छा था।"
 }
 }

@@ -443,6 +443,10 @@ window.PROJECTS=[
     "How can Spotify grow by using what it knows about listening, and not only by adding more users?"
    ],
    [
+    "My part",
+    "I chose the company and the idea for this project."
+   ],
+   [
     "The data",
     "We used an Excel dataset of 1,000 simulated users, compared with public Spotify figures. The users are not real people."
    ],
@@ -503,12 +507,16 @@ window.PROJECTS=[
  {
   "k": "cesim",
   "t": "Cesim simulation",
-  "s": "Team Orche. ICN business functions course",
+  "s": "Team Ochre. ICN business functions course",
   "y": "Course",
   "d": [
    [
     "The question",
     "How do decisions about production, people, sustainability and money change the results of a whole company?"
+   ],
+   [
+    "My part",
+    "I was responsible for production. When we had made more than we sold, we reduced the use of our American factories from 100% to 30%."
    ],
    [
     "The task",
@@ -521,6 +529,14 @@ window.PROJECTS=[
    [
     "How we recovered",
     "In round 4 we corrected the plan, and our market share returned to 16.06%. From round 5, production was controlled and stable. We finished at 10.24%."
+   ],
+   [
+    "The result",
+    [
+     "We finished second of eight teams, with total earnings of 97.7 billion dollars in the simulation.",
+     "We made a profit in every round, and we were first from round 4 to round 6.",
+     "Our sustainability score, 3.96, was the best of all eight teams."
+    ]
    ],
    [
     "Other results",
@@ -538,16 +554,28 @@ window.PROJECTS=[
   "skills": "Performance analysis, dashboards, decision-making, financial statements, teamwork",
   "img": [
    [
-    "e-cesim-share.jpg",
+    "e-cesim-rank.jpg",
+    "The result"
+   ],
+   [
+    "e-cesim-earn.jpg",
     "Performance over eight rounds"
    ],
    [
-    "e-cesim-esg.jpg",
-    "Our sustainability (ESG) score rose in every round, from 2.78 to 3.96."
+    "e-cesim-factory.jpg",
+    "My part"
+   ],
+   [
+    "e-cesim-share.jpg",
+    "What went wrong"
    ],
    [
     "e-cesim-rounds.jpg",
     "How we recovered"
+   ],
+   [
+    "e-cesim-esg.jpg",
+    "Our sustainability (ESG) score rose in every round, from 2.78 to 3.96."
    ],
    [
     "e-cesim-dash.jpg",
@@ -564,6 +592,10 @@ window.PROJECTS=[
    [
     "The company",
     "Kinteraction is a real French app that helps parents and children learn English together through daily activities."
+   ],
+   [
+    "My part",
+    "I was responsible for the report and the presentation."
    ],
    [
     "The problem",
@@ -629,6 +661,10 @@ window.PROJECTS=[
    [
     "The problem",
     "Smartwatches show health numbers, but they do not say how reliable each number is. A false alert can worry people, and a real warning can be missed."
+   ],
+   [
+    "My part",
+    "I designed the MVP, the first simple version of the product concept."
    ],
    [
     "The better question",
@@ -821,6 +857,10 @@ window.PROJECTS=[
     "How do people find their way in the city: with their phone, by following signs, or by asking someone?"
    ],
    [
+    "My part",
+    "I suggested the grand challenge that we worked on: People and Technology."
+   ],
+   [
     "What we did",
     "In three days, we chose the question, spent a full day watching people in Paris, and turned what we saw into a poster and a written dossier."
    ],
@@ -892,6 +932,10 @@ window.PROJECTS=[
     "Explain ideas about leadership and change through scenes from films, instead of only through theory."
    ],
    [
+    "My part",
+    "I chose a scene from the series Andor. It shows the Beckhard-Harris formula: change happens when dissatisfaction, vision and first steps are stronger than resistance."
+   ],
+   [
     "The five ideas",
     [
      "Transformational leadership: Invictus. Mandela asks a sports council to change its vote.",
@@ -912,6 +956,10 @@ window.PROJECTS=[
   ],
   "skills": "Leadership theory, change management, analysis, group presentation",
   "img": [
+   [
+    "e-films-andor.jpg",
+    "My part"
+   ],
    [
     "e-films-five.jpg",
     "The five ideas"
