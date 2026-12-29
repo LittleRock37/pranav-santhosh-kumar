@@ -14,13 +14,15 @@ const S=256,ball=document.createElement('canvas');ball.width=ball.height=S;{cons
 let x=-99,y=-99,lx=x,ly=y,vx=0,vy=0,on=false,down=0,kind='',word='',r=11,ring=0,disc=0,last=0,slow=0,left=0,dead=false,down0=false;const drops=[];
 const add=(px,py,ax,ay,s)=>{if(drops.length>46)drops.shift();drops.push({x:px,y:py,ax,ay,s,a:0,pa:0,pr:0,o:false})};
 const over=t=>{const e=t?.closest?.('#cov button,#grid button,a,button,[role=button]');kind=!e?'':e.closest('#cov,#grid')?'open':'link';word=kind==='open'?(window.TX?.open||'Open'):''};
+/* the page can also move under a resting mouse, for example while scrolling */
+let seen=0;const look=now=>{if(on&&now-seen>90){seen=now;over(document.elementFromPoint(x,y))}};
 const stop=()=>{on=false;root.classList.remove('cur')};
 addEventListener('pointermove',e=>{if(dead)return;if(e.pointerType!=='mouse'){stop();return}x=e.clientX;y=e.clientY;if(!on){lx=x;ly=y;on=true;root.classList.add('cur');lift()}over(e.target)},{passive:true});
 document.addEventListener('mouseleave',stop);addEventListener('blur',stop);
 addEventListener('pointerdown',e=>{if(!on||e.pointerType!=='mouse')return;down0=true;for(let i=0;i<9;i++){const a=i/9*6.283+Math.random();add(x,y,Math.cos(a)*210,Math.sin(a)*210,2+Math.random()*3)}},{passive:true});addEventListener('pointerup',()=>down0=false,{passive:true});
 new MutationObserver(m=>{if(m.some(k=>k.target.open)&&on)lift()}).observe(document.body,{subtree:true,attributes:true,attributeFilter:['open']});
 const paint=(px,py,s,a,k)=>{g.save();g.translate(px,py);if(k>1.01){g.rotate(a);g.scale(k,1/Math.sqrt(k));g.rotate(-a)}g.drawImage(ball,-s,-s,s*2,s*2);g.restore()};
-const frame=now=>{if(dead)return;requestAnimationFrame(frame);const dt=Math.min(.05,(now-last)/1000||.016),raw=now-last;last=now;
+const frame=now=>{if(dead)return;requestAnimationFrame(frame);look(now);const dt=Math.min(.05,(now-last)/1000||.016),raw=now-last;last=now;
  /* a computer that is too slow gets its normal arrow back */
  if(on&&raw<400&&window.__psk?.open&&!window.__curKeep){slow=slow*.97+(raw>45?.03:0);if(slow>.7){dead=true;stop();cv.remove();return}}
  const hero=scrollY<H*.85&&!document.querySelector('dialog[open]'),e=(a,b,k)=>a+(b-a)*(1-Math.exp(-k*dt));
