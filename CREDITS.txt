@@ -1,0 +1,2 @@
+Map heights: Terrain Tiles (Mapzen, hosted on AWS Open Data), with data from SRTM and GMTED2010 (USGS), ETOPO1 (NOAA) and EU-DEM (Copernicus).
+Place pictures: Unsplash, except the personal photos.
