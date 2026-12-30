@@ -65,7 +65,8 @@ window.PROJECTS=[
     "e-datai-road.jpg",
     "The plan"
    ]
-  ]
+  ],
+  "m": 1
  },
  {
   "k": "sport",
@@ -138,7 +139,8 @@ window.PROJECTS=[
     "e-sport-canvas.jpg",
     "The business model"
    ]
-  ]
+  ],
+  "m": 6
  },
  {
   "k": "pds",
@@ -212,7 +214,8 @@ window.PROJECTS=[
     "e-pds-buy.jpg",
     "What people said"
    ]
-  ]
+  ],
+  "m": 1
  },
  {
   "k": "nutri",
@@ -284,7 +287,8 @@ window.PROJECTS=[
     "e-nutri-test.jpg",
     "The method"
    ]
-  ]
+  ],
+  "m": 1
  },
  {
   "k": "aurora",
@@ -348,7 +352,8 @@ window.PROJECTS=[
     "e-aurora-battery.jpg",
     "The risks"
    ]
-  ]
+  ],
+  "m": 1
  },
  {
   "k": "times",
@@ -430,7 +435,8 @@ window.PROJECTS=[
     "e-toi-steps.jpg",
     "Our recommendations"
    ]
-  ]
+  ],
+  "m": 6
  },
  {
   "k": "spotify",
@@ -502,7 +508,8 @@ window.PROJECTS=[
     "e-spotify-money.jpg",
     "The data"
    ]
-  ]
+  ],
+  "m": 1
  },
  {
   "k": "cesim",
@@ -581,7 +588,8 @@ window.PROJECTS=[
     "e-cesim-dash.jpg",
     "The result"
    ]
-  ]
+  ],
+  "m": 1
  },
  {
   "k": "kin",
@@ -650,7 +658,8 @@ window.PROJECTS=[
     "e-kin-rivals.jpg",
     "The competition"
    ]
-  ]
+  ],
+  "m": 1
  },
  {
   "k": "nexel",
@@ -726,7 +735,8 @@ window.PROJECTS=[
     "e-nexel-versus.jpg",
     "The idea"
    ]
-  ]
+  ],
+  "m": 1
  },
  {
   "k": "shein",
@@ -789,7 +799,8 @@ window.PROJECTS=[
     "e-shein-trade.jpg",
     "What we found"
    ]
-  ]
+  ],
+  "m": 0
  },
  {
   "k": "vw",
@@ -844,7 +855,8 @@ window.PROJECTS=[
     "e-vw-verdict.jpg",
     "The conclusion"
    ]
-  ]
+  ],
+  "m": 0
  },
  {
   "k": "expedition",
@@ -919,7 +931,8 @@ window.PROJECTS=[
     "e-sign-work.jpg",
     "What it means for managers"
    ]
-  ]
+  ],
+  "m": 1
  },
  {
   "k": "films",
@@ -976,7 +989,8 @@ window.PROJECTS=[
     "e-films-lewin.jpg",
     "The five ideas"
    ]
-  ]
+  ],
+  "m": 1
  },
  {
   "k": "nature",
@@ -1044,7 +1058,8 @@ window.PROJECTS=[
     "e-enm-model.jpg",
     "How it works"
    ]
-  ]
+  ],
+  "m": 5
  },
  {
   "k": "words",
@@ -1088,6 +1103,7 @@ window.PROJECTS=[
     "e-words-lesson.jpg",
     "The main lesson"
    ]
-  ]
+  ],
+  "m": 0
  }
 ];
