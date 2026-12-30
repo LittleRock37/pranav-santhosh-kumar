@@ -23,7 +23,7 @@ let at=0,covers=[];const D=$('case'),IX=$('index'),LG=$('lang');
 const el=(q,t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;q.append(e);return e};
 const show=i=>{at=i;const p=P[i],b=$('cb');$('ci').src=covers[i];film(i);$('ct').textContent=p.t;$('cs').textContent=p.s;b.replaceChildren();for(const [j,[h,x]] of p.d.entries()){const s=el(b,'section','',j===0?'q1':j===p.m?'me1':'');el(s,'h3',h);if(Array.isArray(x)){const u=el(s,'ul');x.forEach(l=>el(u,'li',l))}else el(s,'p',x)}
  if(p.img.length){const s=el(b,'section'),g=el(s,'div','','pf');for(const [f,t] of p.img){const u=el(g,'figure'),a=el(u,'img');a.src='img/'+f;a.alt=t;el(u,'figcaption',t)}}
- if(p.k==='sport'){const s=el(b,'section');el(s,'h3',TX.site);const q=el(s,'p'),a=el(q,'a',TX.go);a.href='https://claude.ai/artifact/PuM6EaPPH8ym6MnBgcx7FK'}
+ if(p.k==='sport'){const s=el(b,'section');el(s,'h3',TX.site);const q=el(s,'p'),a=el(q,'a',TX.go);a.href='sport-together/?lang='+(TX.lang==='fr'?'fr':'en')}
  const s=el(b,'section','','sk');el(s,'h3',TX.skills);el(s,'p',p.skills);D.scrollTop=0};
 /* the words of the films, written by the page in the language of the visitor and in time with the picture */
 let FW=null;const words=()=>FW||(FW=fetch('vid/'+(TX.lang||'en')+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>fetch('vid/en.json').then(r=>r.json())).catch(()=>null)),
